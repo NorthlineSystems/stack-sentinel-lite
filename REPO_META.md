@@ -10,7 +10,7 @@ Status: staged locally. Nothing pushed, no account created. Push the contents of
 | Description / About (177 chars, ≤ 350) | Free offline check for Next.js + Supabase + Stripe apps: tables without RLS, NEXT_PUBLIC_ secrets, hardcoded live Stripe keys. Technical pre-install check, not a security audit. |
 | Website | https://payhip.com/b/tRcCu |
 | Topics (12, GitHub allows up to 20) | `supabase` `supabase-rls` `row-level-security` `nextjs` `stripe` `security-scanner` `static-analysis` `saas` `vibe-coding` `ai-coding` `python` `secrets-detection` |
-| License | MIT (Lite code only; the Pro version is not in this repo) |
+| License | Northline Systems Free Sampler License v1.0 (not open source; Pro version is not in this repo) |
 | Issues | On (templates in `.github/ISSUE_TEMPLATE/`, blank issues off, link to Pro) |
 | Discussions | Off at launch |
 | CI | `.github/workflows/tests.yml` runs the tests on Python 3.8 and 3.12 |

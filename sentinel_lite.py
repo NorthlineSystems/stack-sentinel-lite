@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Stack Sentinel Lite - free RLS and secret-exposure check for Next.js + Supabase + Stripe repos.
-Northline Systems · MIT License · Pro version: https://payhip.com/b/tRcCu
+Northline Systems · Free Sampler License · Pro version: https://payhip.com/b/tRcCu
 Python 3.8+, standard library only, offline, read-only.
 Technical pre-install check - not a substitute for a formal security audit.
 
