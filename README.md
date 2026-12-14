@@ -17,7 +17,7 @@
 ## Quick start (30 seconds)
 
 ```bash
-git clone https://github.com/OWNER/stack-sentinel-lite.git
+git clone https://github.com/NorthlineSystems/stack-sentinel-lite.git
 cd your-nextjs-app
 python3 /path/to/stack-sentinel-lite/sentinel_lite.py .
 python3 /path/to/stack-sentinel-lite/sentinel_lite.py . --fail-on WARN   # for CI
