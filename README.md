@@ -4,7 +4,7 @@
 
 > **Technical pre-install check — not a substitute for a formal security audit.**
 
-![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-1F5BFF.svg) ![License: Free Sampler](https://img.shields.io/badge/License-Free%20Sampler-1F5BFF.svg) ![Dependencies: none](https://img.shields.io/badge/dependencies-none-1F5BFF.svg) ![Network: none](https://img.shields.io/badge/network-none-1F5BFF.svg)
+[![tests](https://github.com/NorthlineSystems/stack-sentinel-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/NorthlineSystems/stack-sentinel-lite/actions/workflows/tests.yml) ![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-1F5BFF.svg) ![License: Free Sampler](https://img.shields.io/badge/License-Free%20Sampler-1F5BFF.svg) ![Dependencies: none](https://img.shields.io/badge/dependencies-none-1F5BFF.svg) ![Network: none](https://img.shields.io/badge/network-none-1F5BFF.svg)
 
 ## What it checks
 
@@ -36,6 +36,9 @@ FAIL S04  .env.example:3  Secret exposed to the browser via NEXT_PUBLIC_STRIPE_S
 FAIL S04  lib/supabase-admin.ts:6  Secret exposed to the browser via NEXT_PUBLIC_SUPABASE_SERVICE_ROLE_KEY
        fix: Drop the NEXT_PUBLIC_ prefix; read it only on the server
 result: 3 blocking, 0 other
+Not checked by Lite (Stack Sentinel Pro): S02 open RLS policies, S03 service-role key in client code, S05/S06 Stripe webhook signature and raw body, S07 client-set checkout amount, S08 webhook idempotency, S09 API routes without auth
+Pro version: https://payhip.com/b/tRcCu
+Technical pre-install check - not a substitute for a formal security audit.
 ```
 
 ## Lite vs Pro
@@ -52,7 +55,7 @@ result: 3 blocking, 0 other
 | Fix recipes (RLS policy patterns, App Router webhook with raw body + idempotency, server-side prices) | | ✅ |
 | Vulnerable + fixed demo apps, JSON output, agent skill for Claude Code / Codex and a Cursor rule | | ✅ |
 
-**[Get Stack Sentinel Pro on Payhip →](https://payhip.com/b/tRcCu)** · [Product page](https://northlinesystems.pages.dev/stack-sentinel?utm_source=github&utm_medium=readme&utm_campaign=stack-sentinel-lite)
+**[Pro version on the website →](https://northlinesystems.pages.dev/stack-sentinel?utm_source=github&utm_medium=readme&utm_campaign=stack-sentinel-lite)** · [Buy Pro on Payhip](https://payhip.com/b/tRcCu)
 
 ## Honest limits
 
@@ -66,4 +69,4 @@ python3 -m unittest discover -s tests -v
 
 ## License
 
-Free to use, modify and share (Northline Systems Free Sampler License, see [LICENSE](LICENSE)); not for resale. Stack Sentinel Pro is a separate, paid product by Northline Systems. Questions: northlinesystems@proton.me
+Free to use, modify and share (Northline Systems Free Sampler License v1.0, see [LICENSE](LICENSE)); not for resale. Stack Sentinel Pro is a separate, paid product by Northline Systems. Questions: northlinesystems@proton.me
